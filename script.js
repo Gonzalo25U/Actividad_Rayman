@@ -47,8 +47,8 @@ document.getElementById("quitarVida").addEventListener("click", () => {
 });
 
 document.getElementById("agregarLums").addEventListener("click", () => {
-  lums += 10; 
-  puntaje += 30; 
+  lums += 10;
+  puntaje += 30;
   document.getElementById("info").innerHTML = cargarInfo();
 });
 

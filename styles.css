@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;   
+  margin: 0;
+  padding: 0;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background:url("https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/software/switch/70010000001017/7075b9de20b7c835325dd28d4a9dd9e4e1cf58d3aa9339ced81100933902ee31") no-repeat center center fixed;
+  background-size: cover;
+}
+
+.container {
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+  text-align: center;
+  max-width: 400px;
+}
+
+button {
+  background-color: #9eb616;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.info {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #f1f9ff;
+  text-align: left;
+  font-size: 16px;
+}
+
+.card {
+  max-width: 3500px;
+  margin: auto;
+}
